@@ -30,7 +30,7 @@ Occurs when a new game has begun. It also occurs at the beginning of the demo ga
 
 #### Value format
 
-Unknown at this time. So far the value for this message type has always been a list of 10 empty values.
+Unknown at this time. So far the value for this message type has always been a list of 10 empty elements.
 
 #### Examples
 
