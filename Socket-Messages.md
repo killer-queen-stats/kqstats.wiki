@@ -40,7 +40,13 @@ Unknown at this time. So far the value for this message type has always been a l
 
 ### `playerKill`
 
-Occurs when a kill happens.
+Occurs when a kill happens. This includes all types of kills:
+
+* Queen kills queen
+* Queen kills warrior
+* Warrior kills queen
+* Warrior kills warrior
+* Snail eats a drone
 
 #### Value format
 
