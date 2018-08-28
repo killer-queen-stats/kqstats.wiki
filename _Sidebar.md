@@ -5,3 +5,5 @@
 [[Classes]]
 
 [[Socket Messages]]
+
+[[Map Coordinates]]
