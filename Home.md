@@ -6,4 +6,4 @@ Thus the kqstats project was born!
 
 This project aims to collect event data from Killer Queen cabinets and make it available in various ways. Some of the earliest implementations include a kill board for game streaming, with other tools and features planned for the future!
 
-This wiki in particular aims to document the behavior of the Killer Queen cabinets with regards to anything statistics-related, as well as document the structure of this project and how to use it. Findings about the game are used in this project but more importantly are made publicly available for others.
+This wiki in particular aims to document the behavior of the Killer Queen cabinets with regards to anything statistics-related, as well as document the structure of this project and how to use it. Findings about the game are used in this project, but more importantly are made publicly available for others.
