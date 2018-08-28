@@ -4,9 +4,30 @@ Messages from the cabinet use the format `![k[{KEY}],v[{VALUE}]]!`, where `{KEY}
 
 ## Types of messages
 
+Introduced in v1:
+
 - [alive](#alive)
 - [playernames](#playernames)
 - [playerKill](#playerkill)
+
+Introduced in v2: **(TBD)**
+
+- [blessMaiden](#blessmaiden)
+- [reserveMaiden](#reservemaiden)
+- [unreserveMaiden](#unreservemaiden)
+- [useMaiden](#usemaiden)
+- [glance](#glance)
+- [carryFood](#carryfood)
+- [gamestart](#gamestart)
+- [gameend](#gameend)
+- [victory](#victory)
+- [spawn](#spawn)
+- [getOnSnail](#getonsnail)
+- [getOffSnail](#getoffsnail)
+- [snailEat](#snaileat)
+- [snailEscape](#snailescape)
+- [berryDeposit](#berrydeposit)
+- [berryKickIn](#berrykickin)
 
 ### `alive`
 
@@ -40,7 +61,7 @@ Unknown at this time. So far the value for this message type has always been a l
 
 ### `playerKill`
 
-Occurs when a kill happens. This includes all types of kills:
+Occurs when a kill happens. This includes every type of kills:
 
 * Queen kills queen
 * Queen kills warrior
