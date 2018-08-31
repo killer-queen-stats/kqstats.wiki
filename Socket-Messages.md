@@ -1,6 +1,6 @@
 Killer Queen cabinets send out a number of socket messages. Each message has a key, indicating the type of message, and a value, which usually consists of multiple values separated by commas.
 
-Messages from the cabinet use the format `![k[{KEY}],v[{VALUE}]]!`, where `{KEY}` is the type of message, and `{VALUE}` is the value.
+Messages from the cabinet use the format `![k[{KEY}],v[{VALUE}]]!`, where `{KEY}` is the type of message, and `{VALUE}` is a comma-separated string of the values.
 
 ## Types of messages
 
