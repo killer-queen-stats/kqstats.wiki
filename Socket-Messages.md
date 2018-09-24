@@ -4,13 +4,13 @@ Messages from the cabinet use the format `![k[{KEY}],v[{VALUE}]]!`, where `{KEY}
 
 ## Types of messages
 
-Introduced in v1:
+v1:
 
 - [alive](#alive)
 - [playernames](#playernames)
 - [playerKill](#playerkill)
 
-Introduced in v2: **(TBD)**
+v2: **(TBD)**
 
 - [blessMaiden](#blessmaiden)
 - [reserveMaiden](#reservemaiden)
